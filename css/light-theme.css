@@ -1,0 +1,81 @@
+/* Light Theme Overrides - Specific adjustments for light mode */
+body.light-theme .subtitle-text {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #1a1a1a;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+body.light-theme .center-play-btn {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+}
+
+body.light-theme .center-play-btn:hover {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+body.light-theme .progress-buffered {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+body.light-theme .volume-slider,
+body.light-theme input[type="range"] {
+  background: var(--bg-tertiary);
+}
+
+body.light-theme .speed-menu,
+body.light-theme .aspect-menu {
+  background-color: var(--bg-secondary);
+}
+
+body.light-theme .context-menu {
+  background-color: var(--bg-secondary);
+}
+
+body.light-theme .toast {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-left: 4px solid var(--accent-primary);
+}
+
+/* Light theme top bar and control bar */
+body.light-theme .top-bar {
+  background-color: rgba(245, 245, 245, 0.8);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .top-bar:hover,
+body.light-theme .control-bar:hover,
+body.light-theme .top-bar.visible,
+body.light-theme .control-bar.visible {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+body.light-theme .control-bar {
+  background-color: rgba(245, 245, 245, 0.8);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .playlist-drawer {
+  background-color: rgba(250, 250, 250, 0.9);
+  border-left: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .subtitle-list-panel {
+  background-color: rgba(250, 250, 250, 0.95);
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .subtitle-list-header {
+  background-color: rgba(245, 245, 245, 0.9);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme .subtitle-list-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light-theme .subtitle-list-item.active {
+  background-color: rgba(33, 150, 243, 0.12);
+}
